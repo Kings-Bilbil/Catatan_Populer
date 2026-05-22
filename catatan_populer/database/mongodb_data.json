@@ -1,0 +1,20 @@
+[
+    {
+        "id": "N01",
+        "judul": "Arsitektur Microservices",
+        "isi": "Microservices memecah aplikasi monolitik...",
+        "penulis": "Nabil"
+    },
+    {
+        "id": "N02",
+        "judul": "Tutorial React Hooks",
+        "isi": "Gunakan useEffect untuk side effects.",
+        "penulis": "Nabil"
+    },
+    {
+        "id": "N03",
+        "judul": "Mengenal Redis",
+        "isi": "Redis adalah Key-Value store yang sangat cepat.",
+        "penulis": "Nabil"
+    }
+]

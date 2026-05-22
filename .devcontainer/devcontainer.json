@@ -1,0 +1,5 @@
+{
+  "name": "NoSQL Lab",
+  "image": "mcr.microsoft.com/devcontainers/universal:linux",
+  "postCreateCommand": "docker run -d -p 27017:27017 --name nosql-mongo mongo && docker run -d -p 6379:6379 --name nosql-redis redis && pip install pymongo redis"
+}
